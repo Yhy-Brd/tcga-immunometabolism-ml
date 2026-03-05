@@ -37,22 +37,13 @@ Processing steps include:
 
 The computational pipeline follows the workflow below:
 
-TCGA RNA-seq
-↓
-Expression normalization (logCPM)
-↓
-ssGSEA metabolic pathway scoring
-↓
-Immune signature scoring
-↓
-Immune phenotype classification (Cold vs Inflamed)
-↓
-Metabolic–immune correlation analysis
-↓
-Machine learning prediction
-↓
-Feature importance interpretation
-
+1. TCGA RNA-seq data acquisition
+2. Gene expression normalization
+3. ssGSEA metabolic pathway scoring
+4. Immune signature estimation
+5. Immune state classification
+6. Metabolic–immune correlation analysis
+7. Machine learning prediction
 
 ---
 
