@@ -1,0 +1,3 @@
+model,AUC,n_train,n_test,n_features
+GLMNET_lasso,0.6725585505965532,313,135,7
+Ranger_RF,0.6243923994697305,313,135,7

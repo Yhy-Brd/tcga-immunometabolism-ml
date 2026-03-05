@@ -1,0 +1,19 @@
+cat > .gitignore << 'EOF'
+
+#TCGA / GDC data
+GDCdata/
+data/raw/
+data/processed/
+*.tar
+*.gz
+*.rds
+
+#R / system
+.Rhistory
+.RData
+.Rproj.user/
+
+#OS
+.DS_Store
+Thumbs.db
+EOF
